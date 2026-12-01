@@ -397,4 +397,4 @@ De verwachting is dat in de toekomst de Grote Berichten standaard kan worden uit
 
 ### 6.3.4 Plateau 3
 
--   Akkoord op Life cycle management ebMS2 & WUS (afspraken over  datum einde gebruik)
+-   Akkoord op Life cycle management ebMS2 & WUS (afspraken over  datum einde ondersteuning / einde gebruik)
