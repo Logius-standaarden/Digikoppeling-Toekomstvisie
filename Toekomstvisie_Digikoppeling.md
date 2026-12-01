@@ -1,6 +1,6 @@
  ­­­­
 
-# Toekomstvisie Digikoppeling
+# Toekomstbeeld Digikoppeling
 
 Auteurs: Peter Haasnoot, Dennis Passage
 
@@ -10,8 +10,8 @@ Versie: 01-11-2026
 
 > Uitgangspunt voor het toekomstbeeld is dat dit voldoende draagvlak moet hebben bij de betrokken partijen om tot besluitvorming te kunnen komen in het Technisch Overleg Digikoppeling  & MIDO;
 
-## Samenvatting Toekomstvisie
-In de Notitie Toelichting Toekomstvisie Digikoppeling (zie bijlage) wordt voorgesteld om:
+## Samenvatting Toekomstbeeld
+In de Notitie Toelichting Toekomstbeeld Digikoppeling (zie bijlage) wordt voorgesteld om:
 1.	De scope van Digikoppeling uit te breiden van “alleen Overheid naar Overheid” naar zowel “Overheid naar Overheid” als “Overheid naar Bedrijfsleven”
 2.	Een profiel voor uitwisselen van open data aan Digikoppeling toe te voegen.
 3.	Digikoppeling te zien als een gereedschapskist van (koppelvlak)standaarden waarbij standaarden worden opgenomen die voor een bepaalde toepassing en architectuur het meest geschikt zijn
@@ -23,7 +23,7 @@ c. De standaard ebMS3/AS4 (eDelivery) in te voeren <BR>
 
 
 ## Argumenten
-Hieronder worden per voorstel uit de toekomstvisie beknopt aangegeven wat de argumenten hiervoor zijn, een uitgebreide beschrijving van de toekomstvisie vindt u in de bijlage;
+Hieronder worden per voorstel uit het toekomstbeeld Digikoppeling beknopt aangegeven wat de argumenten hiervoor zijn, een uitgebreide beschrijving van het toekomstbeeld vindt u in de bijlage;
 
 _1.1	Voor de gegevensuitwisseling “Overheid naar Bedrijfsleven” zijn nu nog geen standaarden voorgeschreven._
 Door dit wel binnen scope van Digikoppeling te plaatsen wordt de toepassing van de Digikoppeling standaard eenduidiger en wordt het bedrijfsleven een (meer) uniform mechanisme voor gegevensuitwisseling met de overheid geboden;
@@ -41,12 +41,14 @@ Door dit wel binnen scope van Digikoppeling te plaatsen wordt de toepassing van 
      
 5a.1 _De internationale standaard ebMS2 wordt niet langer doorontwikkeld en kent een teruglopende ondersteuning in de markt._ De standaard is hierdoor niet langer een geschikt bouwblok voor nieuwe ontwikkelingen en systemen, door de status “uit te faseren” aan te geven kan dit ook duidelijk aan de gebruikers van Digikoppeling worden aangegeven. (NB gebruik van de standaard in huidige systemen blijft mogelijk conform de termijn afspraken die gemaakt gaan worden hierover)
 
-5b.1 _ebMS3/AS4 (eDelivery) is een standaard die ook in de EU als bouwblok wordt aangeboden en is voor specifieke use cases een geschikte opvolger van ebMS2._ 
+5b.1 _Het WUS Koppelvlak (gebaseerd op de internationale standaarden WS-* van OASIS) was m.n. opgenomen voor gebruik bij bevragingen en synchroon verkeer, inmiddels is het REST-API koppelvlak toegevoegd aan Digikoppeling voor dit type use cases. De WUS standaard is hierdoor niet langer het meest geschikte bouwblok voor nieuwe ontwikkelingen en systemen, door de status “uit te faseren” aan te geven kan dit ook duidelijk aan de gebruikers van Digikoppeling worden aangegeven. (NB gebruik van de standaard in huidige systemen blijft mogelijk conform de termijn afspraken die gemaakt gaan worden hierover)
+
+5c.1 _ebMS3/AS4 (eDelivery) is een standaard die ook in de EU als bouwblok wordt aangeboden en is voor specifieke use cases een geschikte opvolger van ebMS2._ 
 ebMS3/AS4 (eDelivery) biedt net als ebMS2 bepaalde functionaliteiten in het protocol voor asynchroon berichtenverkeer en voor gegarandeerde aflevering van berichten wat voor bepaalde use cases specifiek gewenste functionaliteit is;
 
-5b.2 _ebMS3/AS4 (eDelivery) is een volwassen standaard met uitgebreide ondersteuning ook vanuit de EU._ De EU biedt o.a. open source componenten, compliance tooling en documentatie aan, voordeel is dat we in NL hiervan gebruik kunnen maken en deze niet zelf hoeven te ontwikkelen of onderhouden;
+5c.2 _ebMS3/AS4 (eDelivery) is een volwassen standaard met uitgebreide ondersteuning ook vanuit de EU._ De EU biedt o.a. open source componenten, compliance tooling en documentatie aan, voordeel is dat we in NL hiervan gebruik kunnen maken en deze niet zelf hoeven te ontwikkelen of onderhouden;
 
-5b.3 _ebMS3/AS4 (eDelivery) biedt functionaliteit “out-of-the-box” die in REST-API standaarden niet gestandaardiseerd zijn._ ebMS3/AS4 (eDelivery) is daarmee een geschikte uitbreiding voor Digikoppeling. <BR> 
+5c.3 _ebMS3/AS4 (eDelivery) biedt functionaliteit “out-of-the-box” die in REST-API standaarden niet gestandaardiseerd zijn._ ebMS3/AS4 (eDelivery) is daarmee een geschikte uitbreiding voor Digikoppeling. <BR> 
 __Kanttekening__ <BR>
 NB in eerdere discussies is ook het “REST-API only” scenario besproken waarbij de ontbrekende functionaliteiten in REST-API context nog zouden kunnen worden toegevoegd; 
 Hoewel zeker niet onmogelijk, zijn kosten en tijdsduur voordat een betrouwbare gelijkwaardige standaard op deze manier beschikbaar komt onbekend. 
@@ -54,7 +56,7 @@ Het heeft daarom de voorkeur om het kant en klare bouwblok ebMS3/AS4 (eDelivery)
 (Bij het uitfaseren van ebMS2 kan per geval gekeken worden of voor de specifieke use case het huidige REST-API koppelvlak gebruikt kan worden – of dat ebMS3/AS4 het best gebruikt kan worden.)
 
 
-# BIJLAGE Toekomstvisie Digikoppeling
+# BIJLAGE Toekomstbeeld Digikoppeling
 
 1 Inhoudsopgave
 ===============
@@ -94,7 +96,7 @@ Het heeft daarom de voorkeur om het kant en klare bouwblok ebMS3/AS4 (eDelivery)
 2 Inleiding
 ===========
 
-Voor de Digikoppeling standaard en het onderwerp standaarden voor gegevensuitwisseling in de GDI Architectuur speelt al enige tijd de wens om te komen tot een toekomstvisie voor gegevensuitwisseling standaarden en tot life cycle management op de Digikoppeling koppelvlakstandaarden . In deze notitie wordt de toekomstvisie uitgewerkt en de huidige situatie, toekomstige situatie en het transitiepad aangegeven;
+Voor de Digikoppeling standaard en het onderwerp standaarden voor gegevensuitwisseling in de GDI Architectuur speelt al enige tijd de wens om te komen tot een toekomstbeeld voor gegevensuitwisseling standaarden en tot life cycle management op de Digikoppeling koppelvlakstandaarden . In deze notitie wordt de toekomstbeeld uitgewerkt en de huidige situatie, toekomstige situatie en het transitiepad aangegeven;
 
 3 Huidige situatie (IST)
 ========================
@@ -330,7 +332,8 @@ Per standaard wordt bijgehouden welk type standaard dit is en welke status de st
 | MQTT (Message Queuing Telemetry Transport) (IOT) | Internationale Standaard | In Onderzoek |
 | MCP (Model Context Protocol) | Internationale Standaard | In Onderzoek |
 | ebMS2 | Digikoppeling Profiel | Uit te faseren |
-| WUS | Digikoppeling Profiel  | Uit te faseren ||
+| WUS | Digikoppeling Profiel  | Uit te faseren |
+
 
 Aanpassingen op de status en invoering van nieuwe standaarden verloopt via het Technisch overleg Digikoppeling, en de MIDO governance conform het Digikoppeling Beheermodel
 
@@ -351,6 +354,7 @@ De uitfaseringsplanning is als volgt (voorbeeld):
 
 NB Einde Ondersteuning: 	_De standaard wordt niet meer ondersteund door de beheerder. De standaard valt niet meer binnen de GDI governance en financiering. Gebruik is voor eigen rekening en verantwoordelijkheid, De organisatie is zelf verantwoordelijk voor functionele en security updates._
 
+Opmerking: De Digikoppeling Grote Berichten standaard kan op termijn ook de status 'Uit te faseren' krijgen wanneer de opvolgers van WUS en ebMS2 (d.w.z. REST-API en ebMS3/AS4) voldoende functionaliteit bieden voor grote bestanden, maar dit kan pas besloten worden als de functionaliteit volledig beschikbaar is (Voor REST_API is deze momenteel in ontwikkeling, ebMS3/AS4 heeft in het protocol hier specifiek functionaliteit voor. 
 
 6.2 Transitie van Koppelvlakstandaarden
 ---------------------------------------
@@ -380,7 +384,7 @@ De verwachting is dat in de toekomst de Grote Berichten standaard kan worden uit
 
 ### 6.3.1 Plateau 0
 
--   Akkoord op toekomstvisie
+-   Akkoord op toekomstbeeld
 -   Akkoord op algemene Life cycle management aanpak
 
 (akkoord via TO, MIDO PT GU en PR)
@@ -388,7 +392,7 @@ De verwachting is dat in de toekomst de Grote Berichten standaard kan worden uit
 ### 6.3.2 Plateau 1
 
 -   eDelivery ebMS3AS4  toegevoegd aan de standaard  (Doel : ervaring opdoen met overgang ebMS2 naar ebMS3)
--   Digikoppeling architectuur document aangepast conform toekomst visie
+-   Digikoppeling architectuur document aangepast conform toekomstbeeld
 
 ### 6.3.3 Plateau 2
 
