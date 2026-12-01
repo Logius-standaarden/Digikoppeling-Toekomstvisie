@@ -263,7 +263,7 @@ In onderstaande figuur wordt de relatie tussen standaarden en architectuur type 
 
 ![](media/fig_Architectuur_2.png)
 
-Digikoppeling biedt algemene beveiligingsvoorschriften voor de verschillende koppelvlakstandaarden (zodat deze niet in aparte profielen hoeven te worden bijgehouden)
+Digikoppeling biedt algemene beveiligingsvoorschriften voor de verschillende koppelvlakstandaarden (zodat deze niet in aparte profielen hoeven te worden bijgehouden).
 
 5.5 Algemeen life cycle afwegingskader
 --------------------------------------
