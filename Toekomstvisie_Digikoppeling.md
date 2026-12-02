@@ -398,7 +398,7 @@ De verwachting is dat in de toekomst de Grote Berichten standaard kan worden uit
 ### 6.3.3 Plateau 2 Ondersteunende voorzieningen eDelivery
 
 -   SMP/SML directory  beschikbaar als centrale voorziening voor ebMS3/AS4
--   {optie: extra tooling beschikbaar voor partijen die SMP/SML niet gebruiken (voor bi-laterale koppelingen)}
+-   optie : extra tooling beschikbaar voor partijen die SMP/SML niet gebruiken (voor bi-laterale koppelingen)
 
 ### 6.3.4 Plateau 3 LCM Afspraken evalueren/afstemmen in governance
 
