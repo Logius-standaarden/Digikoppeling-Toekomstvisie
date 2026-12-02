@@ -382,26 +382,27 @@ De verwachting is dat in de toekomst de Grote Berichten standaard kan worden uit
 6.3 Planning & Aanpak eDelivery (ebMS3/AS4) toevoegen aan de standaard
 ----------------------------------------------------------------------
 
-### 6.3.1 Plateau 0
+
+### 6.3.1 Plateau 0 Toekomstbeeld & LCM goedgekeurd in governance
 
 -   Akkoord op toekomstbeeld
 -   Akkoord op algemene Life cycle management aanpak
 
 (akkoord via TO, MIDO PT GU en PR)
 
-### 6.3.2 Plateau 1
+### 6.3.2 Plateau 1 Toekomstbeeld & LCM doorvoeren in Digikoppeling standaard
 
 -   eDelivery ebMS3AS4  toegevoegd aan de standaard  (Doel : ervaring opdoen met overgang ebMS2 naar ebMS3)
 -   Digikoppeling architectuur document aangepast conform toekomstbeeld
 
-### 6.3.3 Plateau 2
+### 6.3.3 Plateau 2 Ondersteunende voorzieningen eDelivery
 
 -   SMP/SML directory  beschikbaar als centrale voorziening voor ebMS3/AS4
 -   {optie: extra tooling beschikbaar voor partijen die SMP/SML niet gebruiken (voor bi-laterale koppelingen)}
 
-### 6.3.4 Plateau 3
+### 6.3.4 Plateau 3 LCM Afspraken evalueren/afstemmen in governance
 
--   Akkoord op Life cycle management ebMS2 & WUS (afspraken over  datum einde ondersteuning / einde gebruik)
+-   Afstemmen Life cycle management ebMS2 & WUS (afspraken over  datum einde ondersteuning / einde gebruik)
 
 ### Planning in de tijd (indicatief)
 
@@ -414,6 +415,4 @@ Onderstaande tabel geeft een indicatie van de verwachte doorlooptijd aan.
 | Plateau 2 |  Ondersteunende voorzieningen eDelivery |  | X |X | X |
 | Plateau 3 |  LCM Afspraken evalueren/afstemmen in governance |  |  |  | | X |
 
-### Beheerkosten ondersteunende voorzienignen (indicatief)
 
-De kosten voor beheer en onderhoud van ondersteunende voorzieningen SMP/SML moeten nog begroot worden maar zullen naar verwachting onder 600.000,- per jaar blijven
