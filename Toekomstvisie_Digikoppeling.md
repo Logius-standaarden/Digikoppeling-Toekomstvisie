@@ -345,7 +345,7 @@ Aanpassingen op de status en invoering van nieuwe standaarden verloopt via het T
 
 Op dit moment  zijn WUS en ebMS2 profielen onderdeel van de standaard, de onderliggende standaarden worden niet meer doorontwikkeld en kennen een teruglopende ondersteuning bij leveranciers.
 
-De uitfaseringsplanning is als volgt (voorbeeld):
+De uitfaseringsplanning is als volgt (voorstel):
 
 | Koppelvlak Standaard | Status | Toelichting | Einde Ondersteuning |
 | --- | --- | --- | --- |
@@ -387,6 +387,7 @@ De verwachting is dat in de toekomst de Grote Berichten standaard kan worden uit
 
 -   Akkoord op toekomstbeeld
 -   Akkoord op algemene Life cycle management aanpak
+-   Akkoord op Life cycle management ebMS2 & WUS
 
 (akkoord via TO, MIDO PT GU en PR)
 
@@ -400,9 +401,9 @@ De verwachting is dat in de toekomst de Grote Berichten standaard kan worden uit
 -   SMP/SML directory  beschikbaar als centrale voorziening voor ebMS3/AS4
 -   optie : extra tooling beschikbaar voor partijen die SMP/SML niet gebruiken (voor bi-laterale koppelingen)
 
-### 6.3.4 Plateau 3 LCM Afspraken evalueren/afstemmen in governance
+### 6.3.4 Plateau 3 LCM Afspraken einde gebruik ebMS2 & WUS
 
--   Afstemmen Life cycle management ebMS2 & WUS (afspraken over  datum einde ondersteuning / einde gebruik)
+-   Afstemmen Life cycle management ebMS2 & WUS (afspraken over datum einde gebruik)
 
 ### Planning in de tijd (indicatief)
 
@@ -413,6 +414,6 @@ Onderstaande tabel geeft een indicatie van de verwachte doorlooptijd aan.
 | Plateau 0 | Toekomstbeeld & LCM goedgekeurd in governance| X | X |
 | Plateau 1 | Toekomstbeeld & LCM doorvoeren in Digikoppeling standaard|  | X | X | 
 | Plateau 2 |  Ondersteunende voorzieningen eDelivery |  | X |X | X |
-| Plateau 3 |  LCM Afspraken evalueren/afstemmen in governance |  |  |  | | X |
+| Plateau 3 |  LCM Afspraken einde gebruik ebMS2 & WUS |  |  |  | | X |
 
 
