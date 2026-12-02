@@ -13,7 +13,7 @@ Versie: 01-11-2026
 ## Samenvatting Toekomstbeeld
 In de Notitie Toelichting Toekomstbeeld Digikoppeling (zie bijlage) wordt voorgesteld om:
 1.	De scope van Digikoppeling uit te breiden van “alleen Overheid naar Overheid” naar zowel “Overheid naar Overheid” als “Overheid naar Bedrijfsleven”
-2.	Een profiel voor uitwisselen van open data aan Digikoppeling toe te voegen.
+2.	Afspraken / profielen voor uitwisselen van open data aan Digikoppeling toe te voegen.
 3.	Digikoppeling te zien als een gereedschapskist van (koppelvlak)standaarden waarbij standaarden worden opgenomen die voor een bepaalde toepassing en architectuur het meest geschikt zijn
 4.	De geformuleerde regels voor Lifecycle management (LCM) van de (koppelvlak)standaarden te volgen
 5.	Wat betreft Lifecycle management (LCM): <BR>
