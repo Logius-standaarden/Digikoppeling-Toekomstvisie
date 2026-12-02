@@ -20,6 +20,7 @@ In de Notitie Toelichting Toekomstbeeld Digikoppeling (zie bijlage) wordt voorge
 a.	De standaard ebMS2 de status “uit te faseren” te geven <BR>
 b.	De standaard WUS de status “uit te faseren” te geven <BR>
 c. De standaard ebMS3/AS4 (eDelivery) in te voeren <BR>
+c. De datum "Einde Ondersteuning" in de Digikoppeling standaard voor ebMS2 en WUS te zetten op 1-1-2030 <BR>
 
 
 ## Argumenten
