@@ -2,7 +2,7 @@
 
 # Toekomstbeeld Digikoppeling
 
-Auteurs: Peter Haasnoot, Dennis Passage
+Auteurs: Peter Haasnoot (Logius), Dennis Passage (Logius), Hans Sinnige (RINIS)
 
 Versie: 01-11-2026 
 
