@@ -195,7 +195,7 @@ Digikoppeling moet worden toegepast bij digitale gegevensuitwisseling die plaats
 
 _nieuwe_formulering:_
 
-Digikoppeling moet worden toegepast bij digitale gegevensuitwisseling die plaatsvindt met systemen van overheidsorgansisaties, dit geldt zowel voor diensten van overheid naar overheid als voor diensten van overheid naar bedrijfsleven. 
+Digikoppeling moet worden toegepast bij digitale gegevensuitwisseling die plaatsvindt met systemen van overheidsorgansisaties, dit geldt zowel voor diensten van overheid naar overheid als voor diensten van overheid naar bedrijfsleven. De verplichting geldt alleen voor sector overstijgende gegegevensuitwisseling.
 
 (NB Dit is de voorgestelde formulering, het Forum Standaardisatie beslist over hoe het toepassingsgebied wordt geformuleerd op de pas-toe-of-leg-uit lijst van het Forum Standaardisatie)
 
