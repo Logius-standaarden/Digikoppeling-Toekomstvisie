@@ -402,3 +402,28 @@ De verwachting is dat in de toekomst de Grote Berichten standaard kan worden uit
 ### 6.3.4 Plateau 3
 
 -   Akkoord op Life cycle management ebMS2 & WUS (afspraken over  datum einde ondersteuning / einde gebruik)
+
+
+````mermaid
+timeline
+    title Indicatieve planning per Plateau
+    section Plateau 0 (2026-2027)
+        Toekomstbeeld & LCM goedgekeurd in governance : Akkoord op toekomstbeeld
+                      : Akkoord op algemene Life cycle management aanpak
+
+    section Plateau 1 (2027-2028)
+        Toekomstbeeld & LCM doorvoeren in Digikoppeling standaard : eDelivery ebMS3AS4  toegevoegd aan de standaard
+                                 : Digikoppeling architectuur document etc. aangepast conform toekomstbeeld 
+    section Plateau 2 (2027-2029)
+        Ondersteunende voorzieningen eDelivery (ebMS3/AS4) : SMP/SML
+                            : Tooling
+    section Plateau 3 (2029-2030)
+        LCM Afspraken afstemmen : datums einde gebruik / einde ondersteuning afgestemd in governance
+````
+
+| Plateau | Toelichting | 2026 | 2027 | 2028 | 2029 | 2030 | 
+| --- | --- | --- | --- | --- | --- | --- | 
+| Plateau 0 | Toekomstbeeld & LCM goedgekeurd in governance| X | X |
+| Plateau 1 | Toekomstbeeld & LCM doorvoeren in Digikoppeling standaard|  | X | X | 
+| Plateau 2 |  Ondersteunende voorzieningen eDelivery |  | X |X | X |
+| Plateau 3 |  LCM Afspraken afstemmen in governance |  |  |  | | X |
