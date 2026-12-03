@@ -4,7 +4,7 @@
 
 Auteurs: Peter Haasnoot (Logius), Dennis Passage (Logius), Hans Sinnige (RINIS)
 
-Versie: 01-11-2026 
+Versie: 01-12-2026 
 
 > In dit document wordt een toekomstbeeld geschetst voor de Digikoppeling standaard, input hiervoor is de themamiddag Digikoppeling van 24/6/2026 zie bijlage voor het verslag van de themamiddag ([20260624 Verslag themamiddag Toekomstvisie Digikoppeling](https://github.com/Logius-standaarden/Overleg/blob/main/Digikoppeling/2026-09-24/20260624_Themadag%20Digikoppeling_verslag.md)
 
@@ -20,7 +20,7 @@ In de Notitie Toelichting Toekomstbeeld Digikoppeling (zie bijlage) wordt voorge
 a.	De standaard ebMS2 de status “uit te faseren” te geven <BR>
 b.	De standaard WUS de status “uit te faseren” te geven <BR>
 c. De standaard ebMS3/AS4 (eDelivery) in te voeren <BR>
-c. De datum "Einde Ondersteuning" in de Digikoppeling standaard voor ebMS2 en WUS te zetten op 1-1-2030 <BR>
+d. De datum "Einde Ondersteuning" voor ebMS2 en WUS in de Digikoppeling standaard te bepalen op 1-1-2030 <BR>
 
 
 ## Argumenten
